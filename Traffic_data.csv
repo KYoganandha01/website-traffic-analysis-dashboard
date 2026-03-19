@@ -1,0 +1,10 @@
+date,source,sessions,bounce_rate,avg_session_duration
+2025-01-01,Organic,1200,45,180
+2025-01-01,Direct,800,50,150
+2025-01-01,Social,600,65,120
+2025-01-02,Organic,1300,42,200
+2025-01-02,Direct,750,55,140
+2025-01-02,Social,700,60,130
+2025-01-03,Organic,1400,40,210
+2025-01-03,Direct,900,52,160
+2025-01-03,Social,650,63,125

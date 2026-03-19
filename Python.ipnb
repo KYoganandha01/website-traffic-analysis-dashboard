@@ -1,0 +1,23 @@
+import pandas as pd
+
+# Load data
+df = pd.read_csv('../data/traffic_data.csv')
+
+# Basic overview
+print(df.head())
+
+# Total sessions by source
+sessions_by_source = df.groupby('source')['sessions'].sum()
+print("\nSessions by Source:\n", sessions_by_source)
+
+# Average bounce rate
+avg_bounce = df.groupby('source')['bounce_rate'].mean()
+print("\nAverage Bounce Rate:\n", avg_bounce)
+
+# Identify highest traffic source
+top_source = sessions_by_source.idxmax()
+print("\nTop Traffic Source:", top_source)
+
+# Identify highest bounce rate source
+high_bounce = avg_bounce.idxmax()
+print("Highest Bounce Rate Source:", high_bounce)
